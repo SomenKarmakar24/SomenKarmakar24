@@ -4,12 +4,15 @@
 
 ### `$ cat about.md`
 
-I build web apps for students and experiment with generative AI.
+<picture>
+  <source media="(max-width: 650px)" srcset="assets/about-mobile.svg">
+  <img src="assets/about.svg" width="850" alt="I build web apps for students, tinker with generative AI, and let a cat review my code. Watch the terminal above. Two blinks mean approved.">
+</picture>
 
 ### `$ ls tech-stack/`
 
-<img src="assets/python.svg" alt="Python" width="176"> <img src="assets/javascript.svg" alt="JavaScript" width="176"> <img src="assets/react.svg" alt="React" width="176"> <img src="assets/nextjs.svg" alt="Next.js" width="176"><br>
-<img src="assets/django.svg" alt="Django" width="176"> <img src="assets/nodejs.svg" alt="Node.js" width="176"> <img src="assets/postgresql.svg" alt="PostgreSQL" width="176"> <img src="assets/firebase.svg" alt="Firebase" width="176">
+<img src="assets/languages.svg" alt="Languages — Python and JavaScript" width="360"> <img src="assets/frontend.svg" alt="Frontend — React and Next.js" width="360"><br>
+<img src="assets/backend.svg" alt="Backend — Django and Node.js" width="360"> <img src="assets/data.svg" alt="Data — PostgreSQL and Firebase" width="360">
 
 ### `$ ls projects/`
 
@@ -19,6 +22,6 @@ I build web apps for students and experiment with generative AI.
 
 ### `$ git log --graph`
 
-[View my contribution graph](https://github.com/SomenKarmakar24)
+[View my contribution graph](https://github.com/SomenKarmakar24#js-contribution-activity-description)
 
 ![Terminal prompt](assets/prompt.svg)

@@ -74,9 +74,23 @@
 <path d="M852 98V81H857V88H864V98ZM909 98V89H915V82H920V98Z" fill="#22893c" stroke="none"/>
 <path d="M930 110H943V116H955V126H961V139H952V130H947V124H940V118H930Z" fill="#123a21" stroke="none"/>
 <path d="M850 122H829M852 128H836M916 122H936M916 128H931" stroke="#47ba5c" stroke-width="2"/>
-<path d="M858 108H874V118H861V115H858ZM895 108H911V115H908V118H895Z" fill="#7fff51" stroke="none"/>
-<path d="M867 108V115M902 108V115" stroke="#000" stroke-width="4"/>
+<!-- Two blinks for code review. Static renderers show open eyes. -->
+<g transform="translate(884 112)" stroke="none">
+  <g>
+    <animateTransform attributeName="transform" type="scale" dur="5.6s" repeatCount="indefinite"
+      keyTimes="0;.43;.445;.465;.485;.515;.53;.55;.57;1"
+      values="1 1;1 1;1 .16;1 .16;1 1;1 1;1 .16;1 .16;1 1;1 1"/>
+    <path fill="#9aff58" d="M-29-6H-9V4H-12V7H-26V4H-29ZM9-6H29V4H26V7H12V4H9Z"/>
+    <g>
+      <animate attributeName="opacity" calcMode="discrete" dur="5.6s" repeatCount="indefinite"
+        keyTimes="0;.442;.47;.527;.555;1" values="1;0;1;0;1;1"/>
+      <path fill="#020504" d="M-21-6H-15V4H-21ZM15-6H21V4H15Z"/>
+      <path fill="#fff" d="M-23-5H-19V-1H-23ZM13-5H17V-1H13Z"/>
+    </g>
+  </g>
+</g>
 <path d="M882 122H888M878 129H884V126M884 129H890" stroke="#64e874" stroke-width="2"/>
 <path d="M862 153V145H867V140H879V145H884V153ZM896 153V145H901V140H913V145H918V153Z" stroke="#54cb6a"/>
+<path d="M869 153V149M877 153V149M903 153V149M911 153V149" stroke="#54cb6a" stroke-width="2"/>
 </g>
 </svg>

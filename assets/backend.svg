@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="102" viewBox="0 0 360 102" font-family="Consolas, 'Liberation Mono', monospace" font-size="17" fill="#f0f6fc">
+  <title>backend/ &#8212; Django and Node.js</title>
+  <path d="M1 88V11Q1 2 10 2H140Q145 2 149 6L157 14H349Q359 14 359 24V88Q359 97 350 97H10Q1 97 1 88Z" fill="#0d1117" stroke="#38444c" stroke-width="1.5"/>
+  <path d="M1 38V11Q1 2 10 2H140Q145 2 149 6L157 14H172" fill="none" stroke="#39ff14" stroke-width="1.5"/>
+  <path d="M18 15H24L27 18H35V28H18ZM18 20H35" fill="#153c21" stroke="#6aff52" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="44" y="28" fill="#73ff5c" font-size="16" font-weight="bold">backend/</text>
+  <path d="M179 50V80" stroke="#30363d"/>
+  <g transform="translate(18 49)">
+    <path fill="#45ce97" fill-rule="evenodd" d="M13 1H19V25Q0 29 2 16Q3 8 13 9ZM13 14Q7 13 8 18Q8 22 13 21ZM22 1H28V7H22ZM22 9H28V22Q28 30 21 32L16 29Q22 27 22 22Z"/>
+    <text x="42" y="22">Django</text>
+  </g>
+  <g transform="translate(195 49)">
+    <path stroke="#82c653" stroke-width="2.3" fill="none" d="M16 1L29 9V23L16 31L3 23V9Z"/><path stroke="#82c653" stroke-width="2.2" fill="none" d="M12 10V21Q12 26 7 23M23 13Q22 10 19 11C14 12 15 15 19 16S25 20 21 21Q16 22 15 19"/>
+    <text x="42" y="22">Node.js</text>
+  </g>
+</svg>

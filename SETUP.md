@@ -28,7 +28,7 @@ node scripts/update-projects.mjs SomenKarmakar24
 node scripts/preview.mjs
 ```
 
-Edit the introduction, contacts and other sections directly in README.md. Keep exactly one ordered pair of PROJECTS comments. Everything between them and the numeric SVG files in assets/generated/ are rebuilt automatically. Keep personal assets elsewhere. Add an email badge only after approving the address for public display. GitHub displays the native contribution graph below the profile README.
+Edit the About text in both assets/about.svg and assets/about-mobile.svg. Keep the matching alt text in README.md in sync. Check both widths after changing the line breaks. Edit contacts and other sections directly in README.md. Keep exactly one ordered pair of PROJECTS comments. Everything between them and the numeric SVG files in assets/generated/ are rebuilt automatically. Keep personal assets elsewhere. Add an email badge only after approving the address for public display. GitHub displays the native contribution graph below the profile README.
 
 ## Publish only with Somen’s approval
 

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="102" viewBox="0 0 360 102" font-family="Consolas, 'Liberation Mono', monospace" font-size="17" fill="#f0f6fc">
+  <title>data/ &#8212; PostgreSQL and Firebase</title>
+  <path d="M1 88V11Q1 2 10 2H140Q145 2 149 6L157 14H349Q359 14 359 24V88Q359 97 350 97H10Q1 97 1 88Z" fill="#0d1117" stroke="#38444c" stroke-width="1.5"/>
+  <path d="M1 38V11Q1 2 10 2H140Q145 2 149 6L157 14H172" fill="none" stroke="#39ff14" stroke-width="1.5"/>
+  <path d="M18 15H24L27 18H35V28H18ZM18 20H35" fill="#153c21" stroke="#6aff52" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="44" y="28" fill="#73ff5c" font-size="16" font-weight="bold">data/</text>
+  <path d="M179 50V80" stroke="#30363d"/>
+  <g transform="translate(18 49)">
+    <g stroke="#b2dbff" stroke-width="1.4" fill="#32618b"><path d="M16 4C3-1-3 3 5 23Q7 27 12 20L16 21V28Q21 34 22 23Q31 23 31 19L26 20C37 1 27 0 16 4Z"/><path d="M16 21Q8 17 10 9Q15-2 25 11Q21 10 22 23M12 20Q10 23 7 23Q10 26 16 23V18M13 12h2M21 12h-2" fill="none"/></g>
+    <text x="42" y="22">PostgreSQL</text>
+  </g>
+  <g transform="translate(195 49)">
+    <path fill="#ff9100" d="M4 24L7 1L14 13Z"/><path fill="#ff7000" d="M4 24L13 11L16 5L21 14Z"/><path fill="#ffca28" d="M4 24L25 4L29 24L16 31Z"/>
+    <text x="42" y="22">Firebase</text>
+  </g>
+</svg>

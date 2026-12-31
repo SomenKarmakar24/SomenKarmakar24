@@ -8,7 +8,8 @@ const root = new URL('../',import.meta.url)
 export async function preview(markdown, files = new Map()) {
   const body = markdown.replaceAll('\r','').trim().split(/\n\n+/).map(block => {
     if (block.startsWith('### ')) return '<h3><code>'+block.slice(5,-1)+'</code></h3>'
-    return '<p>'+block.replace(/!\[([^\]]*)\]\((assets\/[^)]+)\)/g, '<img alt="$1" src="$2">')
+    return '<p>'+block.replace(/\*\*([^*<>\n]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/!\[([^\]]*)\]\((assets\/[^)]+)\)/g, '<img alt="$1" src="$2">')
       .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2">$1</a>')+'</p>'
   }).join('\n')
   let html = `<!doctype html><html lang="en"><meta charset="utf-8">
@@ -24,11 +25,11 @@ a{color:#58a6ff;text-decoration:none}a:hover{text-decoration:underline}
 @media(max-width:650px){main{padding:16px;margin:0;border:0}}
 @media(prefers-color-scheme:light){body{background:white;color:#1f2328}main{border-color:#d1d9e0}a{color:#0969da}}
 </style><main>${body}</main></html>`
-  for (const [,src] of body.matchAll(/src="(assets\/[\w./-]+\.svg)"/g)) {
+  for (const [,attr,src] of body.matchAll(/(src|srcset)="(assets\/[\w./-]+\.svg)"/g)) {
     if (src.includes('..')) throw new Error('Unexpected asset path')
     const svg = src.startsWith('assets/generated/') && files.has(src.split('/').at(-1))
       ? files.get(src.split('/').at(-1)) : await readFile(new URL(src,root))
-    html = html.replaceAll('src="'+src+'"', 'src="data:image/svg+xml;base64,'+Buffer.from(svg).toString('base64')+'"')
+    html = html.replaceAll(attr+'="'+src+'"', attr+'="data:image/svg+xml;base64,'+Buffer.from(svg).toString('base64')+'"')
   }
   await mkdir(new URL('.preview/',root),{recursive:true})
   await writeFile(new URL('.preview/index.html',root),html)

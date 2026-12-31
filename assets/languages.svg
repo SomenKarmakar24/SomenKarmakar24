@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="102" viewBox="0 0 360 102" font-family="Consolas, 'Liberation Mono', monospace" font-size="17" fill="#f0f6fc">
+  <title>languages/ &#8212; Python and JavaScript</title>
+  <path d="M1 88V11Q1 2 10 2H140Q145 2 149 6L157 14H349Q359 14 359 24V88Q359 97 350 97H10Q1 97 1 88Z" fill="#0d1117" stroke="#38444c" stroke-width="1.5"/>
+  <path d="M1 38V11Q1 2 10 2H140Q145 2 149 6L157 14H172" fill="none" stroke="#39ff14" stroke-width="1.5"/>
+  <path d="M18 15H24L27 18H35V28H18ZM18 20H35" fill="#153c21" stroke="#6aff52" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="44" y="28" fill="#73ff5c" font-size="16" font-weight="bold">languages/</text>
+  <path d="M179 50V80" stroke="#30363d"/>
+  <g transform="translate(18 49)">
+    <path fill="#458cca" d="M8 10V5Q8 1 16 1T24 5V12Q24 15 21 15H11Q6 15 6 22H4Q0 22 0 16T4 10H17V9H8Z"/><path fill="#ffdb50" d="M24 22V27Q24 31 16 31T8 27V20Q8 17 11 17H21Q26 17 26 10H28Q32 10 32 16T28 22H15V23H24Z"/><path stroke="white" stroke-width="3" d="M12 5h2M18 27h2"/>
+    <text x="42" y="22">Python</text>
+  </g>
+  <g transform="translate(195 49)">
+    <rect width="32" height="32" rx="3" fill="#f7df1e"/><text x="5" y="28" font-size="19" font-family="Arial,sans-serif" font-weight="bold" fill="black">JS</text>
+    <text x="42" y="22">JavaScript</text>
+  </g>
+</svg>

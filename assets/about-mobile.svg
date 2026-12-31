@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="202" viewBox="0 0 390 202" font-family="Consolas, 'Liberation Mono', monospace" font-size="16" fill="#f0f6fc">
+  <title>About Somen Karmakar</title>
+  <rect x="1" y="1" width="388" height="200" rx="11" fill="#030806" stroke="#39ff14" stroke-width="1.5"/>
+  <path d="M2 32H388" stroke="#236329"/>
+  <g transform="translate(15 16)">
+    <circle r="4.5" fill="#39ff14"/>
+    <circle cx="15" r="4.5" fill="#209539"/>
+    <circle cx="30" r="4.5" fill="#145225"/>
+  </g>
+  <text x="195" y="21" font-size="13" text-anchor="middle" fill="#aceab0">somen@matrix ~ /about.md</text>
+  <path d="M30 46V187" stroke="#21432b"/>
+  <g transform="translate(0 60)">
+    <text x="11" fill="#8aa496" font-size="12">01</text>
+    <text x="39">I build web apps for students,</text>
+  </g>
+  <g transform="translate(0 86)">
+    <text x="11" fill="#8aa496" font-size="12">02</text>
+    <text x="39">tinker with generative AI, and let</text>
+  </g>
+  <g transform="translate(0 112)">
+    <text x="11" fill="#8aa496" font-size="12">03</text>
+    <text x="39">a cat review my code.</text>
+  </g>
+  <g transform="translate(0 148)">
+    <text x="11" fill="#8aa496" font-size="12">04</text>
+    <text x="39">Watch the terminal above.</text>
+  </g>
+  <g transform="translate(0 174)">
+    <text x="11" fill="#8aa496" font-size="12">05</text>
+    <text x="39"><tspan fill="#39ff14" font-weight="bold">Two blinks mean approved.</tspan></text>
+  </g>
+</svg>
