@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="82" viewBox="0 0 40 82">
+<rect x="3" y="1" width="36" height="80" rx="8" fill="#0d1117" stroke="#39ff14"/>
+<path d="M15 23L27 11M16 11H27V22" stroke="#39ff14" stroke-width="2" fill="none"/>
+<text transform="translate(16 34) rotate(90)" font-family="monospace" font-size="15" fill="#39ff14">Live</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="119" viewBox="0 0 360 119" font-family="Consolas, 'Liberation Mono', monospace" font-size="14" fill="#f0f6fc">
+<rect x=".75" y=".75" width="358.5" height="117.5" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<path d="M19 18H33V32H21V18M19 18V35H33M24 22H29" stroke="#39ff14" stroke-width="2" fill="none"/>
+<g fill="#39ff14" font-size="19" font-weight="bold">
+<text x="44" y="33">AdMorph</text>
+</g>
+
+<path d="M18 50H342" stroke="#30363d"/>
+<g fill="#c4ced8">
+<circle cx="23" cy="67" r="5" fill="#39ff14"/>
+<text x="36" y="71">TypeScript</text>
+<g transform="translate(18 91)">
+<path d="M8-13L10-8L16-7L12-3L13 2L8-1L3 2L4-3L0-7L6-8Z" fill="none" stroke="#c4ced8"/>
+<text x="23">0 stars</text>
+<g transform="translate(171 -11)" stroke="#c4ced8" fill="none" stroke-width="1.5"><path d="M2 2V6H14V2M8 6V11"/><circle cx="2" r="2"/><circle cx="14" r="2"/><circle cx="8" cy="13" r="2"/></g>
+<text x="195">0 forks</text>
+</g></g>
+</svg>

@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="58" viewBox="0 0 176 58" font-family="Consolas, 'Liberation Mono', monospace" fill="#f0f6fc">
+<rect x=".75" y=".75" width="174.5" height="56.5" rx="8" fill="#0D1117" stroke="#30363d" stroke-width="1.5"/><g transform="translate(12 13)"><path fill="#458cca" d="M8 10V5Q8 1 16 1T24 5V15H11Q6 15 6 22H4Q0 22 0 16T4 10H17V9H8Z"/><path fill="#ffdb50" d="M24 22V27Q24 31 16 31T8 27V17H21Q26 17 26 10H28Q32 10 32 16T28 22H15V23H24Z"/><path stroke="white" stroke-width="3" d="M12 5h2M18 27h2"/></g><text x="55" y="35" font-size="18">Python</text>
+</svg>

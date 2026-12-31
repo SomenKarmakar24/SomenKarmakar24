@@ -1,0 +1,50 @@
+name: Update public projects
+
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile-gallery
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'SomenKarmakar24/SomenKarmakar24' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node --test
+      - name: Refresh from the unauthenticated public API
+        env:
+          OWNER: ${{ github.repository_owner }}
+        run: node scripts/update-projects.mjs "$OWNER"
+      - name: Publish changes on the default branch
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- README.md
+          if [[ -d assets/generated ]] || git ls-files --error-unmatch assets/generated >/dev/null 2>&1; then
+            git add -A -- assets/generated/
+          fi
+          if git diff --cached --quiet; then
+            echo 'Gallery is current.'
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public projects"
+          if ! git push origin "HEAD:refs/heads/$BRANCH"; then
+            echo "::error::Push blocked. Check branch rules, token permissions and concurrent updates. The previous gallery may be stale."
+            exit 1
+          fi

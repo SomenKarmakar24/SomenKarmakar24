@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="58" viewBox="0 0 176 58" font-family="Consolas, 'Liberation Mono', monospace" fill="#f0f6fc">
+<rect x=".75" y=".75" width="174.5" height="56.5" rx="8" fill="#0D1117" stroke="#30363d" stroke-width="1.5"/><g transform="translate(12 13)"><path fill="#ffca28" d="M3 24L7 1L13 12L17 6L29 24L16 31Z"/><path fill="#ff8f00" d="M3 24L13 12L18 19Z"/><path fill="#ffb300" d="M3 24L25 4L29 24L16 31Z"/></g><text x="55" y="35" font-size="18">Firebase</text>
+</svg>

@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="58" viewBox="0 0 176 58" font-family="Consolas, 'Liberation Mono', monospace" fill="#f0f6fc">
+<rect x=".75" y=".75" width="174.5" height="56.5" rx="8" fill="#0D1117" stroke="#30363d" stroke-width="1.5"/><g transform="translate(12 13)"><g stroke="#b2dbff" stroke-width="1.4" fill="#32618b"><path d="M16 4C3-1-3 3 5 23Q7 27 12 20L16 21V28Q21 34 22 23Q31 23 31 19L26 20C37 1 27 0 16 4Z"/><path d="M16 21Q8 17 10 9Q15-2 25 11Q21 10 22 23M12 20Q10 23 7 23Q10 26 16 23V18M13 12h2M21 12h-2" fill="none"/></g></g><text x="55" y="35" font-size="18">PostgreSQL</text>
+</svg>
