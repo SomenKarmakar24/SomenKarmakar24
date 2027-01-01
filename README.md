@@ -17,6 +17,7 @@
 ### `$ ls projects/`
 
 <!-- PROJECTS:START -->
+<a href="https://github.com/SomenKarmakar24/study-grid"><img src="assets/generated/1499584189.svg" alt="study-grid on GitHub" width="300"></a><a href="https://studygrid.somenkarmaka.me/"><img src="assets/demo.svg" width="40" alt="Live demo for study-grid"></a>
 <a href="https://github.com/SomenKarmakar24/AdMorph"><img src="assets/generated/1223585345.svg" alt="AdMorph on GitHub" width="360"></a>
 <!-- PROJECTS:END -->
 
